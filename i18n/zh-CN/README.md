@@ -11,11 +11,12 @@
 
 <p align="center">
   <a href="https://github.com/elvinzou/upyougo-releases/releases/latest"><img src="https://img.shields.io/github/v/release/elvinzou/upyougo-releases?style=flat-square&color=1f6f5f&label=Release" alt="Latest Release"></a>
+  <a href="https://github.com/elvinzou/upyougo-releases/actions/workflows/windows.yml"><img src="https://img.shields.io/github/actions/workflow/status/elvinzou/upyougo-releases/windows.yml?branch=main&style=flat-square&label=Build" alt="Windows Build"></a>
   <a href="https://github.com/elvinzou/upyougo-releases/releases"><img src="https://img.shields.io/github/downloads/elvinzou/upyougo-releases/total?style=flat-square&color=2d8a76&label=Downloads" alt="Total Downloads"></a>
   <a href="https://github.com/elvinzou/upyougo-releases/stargazers"><img src="https://img.shields.io/github/stars/elvinzou/upyougo-releases?style=flat-square&color=e6a23c&label=Stars" alt="GitHub Stars"></a>
+  <a href="../../LICENSE"><img src="https://img.shields.io/badge/License-Apache--2.0-blue?style=flat-square" alt="Apache-2.0 License"></a>
   <img src="https://img.shields.io/badge/Windows-10%2F11%20x64-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows 10/11 x64">
   <img src="https://img.shields.io/badge/%E7%95%8C%E9%9D%A2-English%20%7C%20%E7%AE%80%E4%B8%AD-4b5563?style=flat-square" alt="English and Simplified Chinese UI">
-  <img src="https://img.shields.io/badge/%E9%9A%90%E7%A7%81-%E6%9C%AC%E5%9C%B0%E5%AD%98%E5%82%A8%20%C2%B7%20%E5%85%8D%E7%99%BB%E5%BD%95-173d35?style=flat-square" alt="Local-first, no account">
 </p>
 
 <p align="center">
@@ -144,7 +145,7 @@ UpYouGo 把两者合在了一起：**该安静的时候绝不打扰，该起身�
 <summary><strong>Windows 弹出“已保护你的电脑”？ / 常见问题</strong></summary>
 
 - **未签名提示**：当前独立安装版尚未购买商业代码签名证书。确认文件来自本仓库 [Releases](https://github.com/elvinzou/upyougo-releases/releases/latest) 后，点击「更多信息 → 仍要运行」；也可核对随包发布的 `.sha256` 校验值。
-- **GitHub 自动生成的 Source code ZIP 不是安装包**：本仓库目前仅分发安装包与文档，运行程序请前往 Releases 下载。
+- **GitHub 自动生成的 Source code ZIP 是源码，不是直接运行的安装包**：普通用户请从 Releases 下载 `UpYouGo-Setup.exe` 或 `UpYouGo-Windows-x64.zip`；开发者可按下方命令自行构建。
 - **个人备份包含哪些内容？**：包含设置、统计和行为记录，**不包含自定义角色素材**；迁移电脑时请另行保留原角色包。
 
 </details>
@@ -164,9 +165,32 @@ UpYouGo 把两者合在了一起：**该安静的时候绝不打扰，该起身�
 - 短中断且同一工作时段自动接续；较长中断或跨时段等待选择。首次从 `1.4.0` 或更早版本升级没有旧进度可恢复。
 - 安装器和维护工具仍为中文，应用主界面支持 English / 简体中文。
 - 微信截图浮层在具体版本中的表现、真实多显示器与混合 DPI 组合仍需对应环境验证。
-- 目前暂未提供完整卸载器与旧版本目录自动清理入口；完整源码正在进行隐私脱敏与开源整理。
+- 目前暂未提供完整卸载器与旧版本目录自动清理入口。
+- 早期私有开发历史与无关原型保持私有；本仓库提供自 v1.4.2 起经隐私审计的纯净 Windows 桌面版源码。
 
 </details>
+
+---
+
+## 从源码构建
+
+需要 Windows 10/11 x64 与 .NET Framework 4.8（使用系统自带 `csc.exe`）；运行主面板还需 [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
+
+```powershell
+git clone https://github.com/elvinzou/upyougo-releases.git
+cd upyougo-releases/WindowsReminder
+.\Package-UpYouGo.ps1
+```
+
+产物位于 `WindowsReminder/dist/`。测试与贡献方式见 [CONTRIBUTING.md](../../CONTRIBUTING.md)。
+
+---
+
+## 开源协议与素材版权
+
+- **源代码**：基于 **[Apache License 2.0](../../LICENSE)** 开源（见 [NOTICE](../../NOTICE)）。
+- **原创角色美术、图标与宣传图片**（`WindowsReminder/Assets/` 与 `/assets/`）：**保留所有权利（All Rights Reserved）**，不适用 Apache-2.0；详见 [WindowsReminder/Assets/LICENSE](../../WindowsReminder/Assets/LICENSE)。
+- **第三方组件**：Microsoft Edge WebView2 SDK DLL 说明见 [THIRD_PARTY_NOTICES.md](../../THIRD_PARTY_NOTICES.md)。
 
 ---
 

@@ -1,0 +1,13 @@
+# Artwork & Brand Assets Notice
+
+The source code of **UpYouGo (起身啦)** is licensed under the [Apache License 2.0](../../LICENSE).
+
+**The character artwork, sprite sheets, icons, and bundled companion assets in this directory (and promotional screenshots/animations in `/assets`) are NOT covered by Apache License 2.0.**
+
+All rights reserved by the UpYouGo project author (`elvinzou`), except where explicitly noted otherwise in a character pack's own license field.
+
+- You **may** view, compile, and run these assets as part of building or using UpYouGo itself.
+- You **may not** extract, resell, rebrand, or redistribute these character graphics separately or as part of another product without prior written permission.
+- Custom character packs that **you** create or import into `%APPDATA%\LumbarReminder\characters\` remain under their respective creators' licenses.
+
+In particular, **Jiu Qian Sui** (`dog_reference/dog-atlas.png`) is a stylized companion illustration inspired by a real dog owned by the author; no original photographs are included in this repository.

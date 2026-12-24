@@ -11,10 +11,11 @@
 
 <p align="center">
   <a href="https://github.com/elvinzou/upyougo-releases/releases/latest"><img src="https://img.shields.io/github/v/release/elvinzou/upyougo-releases?style=flat-square&color=1f6f5f&label=Release" alt="Latest Release"></a>
+  <a href="https://github.com/elvinzou/upyougo-releases/actions/workflows/windows.yml"><img src="https://img.shields.io/github/actions/workflow/status/elvinzou/upyougo-releases/windows.yml?branch=main&style=flat-square&label=Build" alt="Windows Build"></a>
   <a href="https://github.com/elvinzou/upyougo-releases/releases"><img src="https://img.shields.io/github/downloads/elvinzou/upyougo-releases/total?style=flat-square&color=2d8a76&label=Downloads" alt="Total Downloads"></a>
   <a href="https://github.com/elvinzou/upyougo-releases/stargazers"><img src="https://img.shields.io/github/stars/elvinzou/upyougo-releases?style=flat-square&color=e6a23c&label=Stars" alt="GitHub Stars"></a>
+  <a href="../../LICENSE"><img src="https://img.shields.io/badge/License-Apache--2.0-blue?style=flat-square" alt="Apache-2.0 License"></a>
   <img src="https://img.shields.io/badge/Windows-10%2F11%20x64-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows 10/11 x64">
-  <img src="https://img.shields.io/badge/UI-English%20%7C%20%E7%AE%80%E4%B8%AD-4b5563?style=flat-square" alt="English and Simplified Chinese UI">
 </p>
 
 <p align="center">

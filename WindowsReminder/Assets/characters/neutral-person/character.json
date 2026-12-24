@@ -1,0 +1,299 @@
+{
+  "version": 1,
+  "id": "neutral-person",
+  "name": "Q 版伙伴",
+  "nameEn": "Chibi companion",
+  "description": "友好又精神，伸个懒腰，一起换个姿势。",
+  "descriptionEn": "A friendly companion, ready for a stretch and a change of posture.",
+  "author": "UpYouGo",
+  "license": "Original artwork generated for UpYouGo",
+  "rendering": "smooth",
+  "baseWidth": 400,
+  "baseHeight": 400,
+  "anchorX": 200,
+  "anchorY": 376,
+  "actions": {
+    "idle": [
+      {
+        "image": "atlas.png",
+        "x": 161,
+        "y": 15,
+        "width": 190,
+        "height": 345,
+        "offsetX": 105,
+        "offsetY": 31,
+        "duration": 2500
+      }
+    ],
+    "blink": [
+      {
+        "image": "atlas.png",
+        "x": 456,
+        "y": 13,
+        "width": 187,
+        "height": 346,
+        "offsetX": 106,
+        "offsetY": 30,
+        "duration": 110
+      },
+      {
+        "image": "atlas.png",
+        "x": 161,
+        "y": 15,
+        "width": 190,
+        "height": 345,
+        "offsetX": 105,
+        "offsetY": 31,
+        "duration": 100
+      }
+    ],
+    "look": [
+      {
+        "image": "atlas.png",
+        "x": 765,
+        "y": 15,
+        "width": 204,
+        "height": 345,
+        "offsetX": 98,
+        "offsetY": 31,
+        "duration": 500
+      },
+      {
+        "image": "atlas.png",
+        "x": 161,
+        "y": 15,
+        "width": 190,
+        "height": 345,
+        "offsetX": 105,
+        "offsetY": 31,
+        "duration": 140
+      }
+    ],
+    "pet": [
+      {
+        "image": "atlas.png",
+        "x": 1105,
+        "y": 15,
+        "width": 186,
+        "height": 344,
+        "offsetX": 107,
+        "offsetY": 32,
+        "duration": 900
+      },
+      {
+        "image": "atlas.png",
+        "x": 161,
+        "y": 15,
+        "width": 190,
+        "height": 345,
+        "offsetX": 105,
+        "offsetY": 31,
+        "duration": 140
+      }
+    ],
+    "feed": [
+      {
+        "image": "atlas.png",
+        "x": 149,
+        "y": 372,
+        "width": 202,
+        "height": 327,
+        "offsetX": 99,
+        "offsetY": 49,
+        "duration": 1300
+      },
+      {
+        "image": "atlas.png",
+        "x": 1105,
+        "y": 15,
+        "width": 186,
+        "height": 344,
+        "offsetX": 107,
+        "offsetY": 32,
+        "duration": 300
+      },
+      {
+        "image": "atlas.png",
+        "x": 161,
+        "y": 15,
+        "width": 190,
+        "height": 345,
+        "offsetX": 105,
+        "offsetY": 31,
+        "duration": 140
+      }
+    ],
+    "play": [
+      {
+        "image": "atlas.png",
+        "x": 431,
+        "y": 388,
+        "width": 232,
+        "height": 310,
+        "offsetX": 84,
+        "offsetY": 66,
+        "duration": 1250
+      },
+      {
+        "image": "atlas.png",
+        "x": 772,
+        "y": 702,
+        "width": 201,
+        "height": 362,
+        "offsetX": 99,
+        "offsetY": 14,
+        "duration": 300
+      },
+      {
+        "image": "atlas.png",
+        "x": 161,
+        "y": 15,
+        "width": 190,
+        "height": 345,
+        "offsetX": 105,
+        "offsetY": 31,
+        "duration": 140
+      }
+    ],
+    "drag": [
+      {
+        "image": "atlas.png",
+        "x": 749,
+        "y": 370,
+        "width": 257,
+        "height": 309,
+        "offsetX": 71,
+        "offsetY": 47,
+        "duration": 1000
+      }
+    ],
+    "drop": [
+      {
+        "image": "atlas.png",
+        "x": 1077,
+        "y": 398,
+        "width": 234,
+        "height": 302,
+        "offsetX": 83,
+        "offsetY": 74,
+        "duration": 240
+      },
+      {
+        "image": "atlas.png",
+        "x": 161,
+        "y": 15,
+        "width": 190,
+        "height": 345,
+        "offsetX": 105,
+        "offsetY": 31,
+        "duration": 180
+      }
+    ],
+    "stand": [
+      {
+        "image": "atlas.png",
+        "x": 147,
+        "y": 704,
+        "width": 192,
+        "height": 363,
+        "offsetX": 104,
+        "offsetY": 13,
+        "duration": 1200
+      }
+    ],
+    "sit": [
+      {
+        "image": "atlas.png",
+        "x": 442,
+        "y": 774,
+        "width": 246,
+        "height": 293,
+        "offsetX": 77,
+        "offsetY": 83,
+        "duration": 1200
+      }
+    ],
+    "confirm": [
+      {
+        "image": "atlas.png",
+        "x": 772,
+        "y": 702,
+        "width": 201,
+        "height": 362,
+        "offsetX": 99,
+        "offsetY": 14,
+        "duration": 800
+      },
+      {
+        "image": "atlas.png",
+        "x": 161,
+        "y": 15,
+        "width": 190,
+        "height": 345,
+        "offsetX": 105,
+        "offsetY": 31,
+        "duration": 160
+      }
+    ],
+    "greet": [
+      {
+        "image": "atlas.png",
+        "x": 772,
+        "y": 702,
+        "width": 201,
+        "height": 362,
+        "offsetX": 99,
+        "offsetY": 14,
+        "duration": 650
+      },
+      {
+        "image": "atlas.png",
+        "x": 161,
+        "y": 15,
+        "width": 190,
+        "height": 345,
+        "offsetX": 105,
+        "offsetY": 31,
+        "duration": 140
+      }
+    ],
+    "rest": [
+      {
+        "image": "atlas.png",
+        "x": 1094,
+        "y": 789,
+        "width": 227,
+        "height": 272,
+        "offsetX": 86,
+        "offsetY": 104,
+        "duration": 5000
+      }
+    ]
+  },
+  "lines": {
+    "pet": [
+      "嘿嘿，谢谢你。"
+    ],
+    "pet-en": [
+      "Hehe, thank you."
+    ],
+    "feed": [
+      "补充一点能量。"
+    ],
+    "feed-en": [
+      "A little energy boost."
+    ],
+    "play": [
+      "接住！"
+    ],
+    "play-en": [
+      "Catch!"
+    ],
+    "confirm": [
+      "一起换个姿势！"
+    ],
+    "confirm-en": [
+      "Let us change posture together!"
+    ]
+  }
+}

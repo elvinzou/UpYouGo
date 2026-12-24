@@ -11,11 +11,12 @@
 
 <p align="center">
   <a href="https://github.com/elvinzou/upyougo-releases/releases/latest"><img src="https://img.shields.io/github/v/release/elvinzou/upyougo-releases?style=flat-square&color=1f6f5f&label=Release" alt="Latest Release"></a>
+  <a href="https://github.com/elvinzou/upyougo-releases/actions/workflows/windows.yml"><img src="https://img.shields.io/github/actions/workflow/status/elvinzou/upyougo-releases/windows.yml?branch=main&style=flat-square&label=Build" alt="Windows Build"></a>
   <a href="https://github.com/elvinzou/upyougo-releases/releases"><img src="https://img.shields.io/github/downloads/elvinzou/upyougo-releases/total?style=flat-square&color=2d8a76&label=Downloads" alt="Total Downloads"></a>
   <a href="https://github.com/elvinzou/upyougo-releases/stargazers"><img src="https://img.shields.io/github/stars/elvinzou/upyougo-releases?style=flat-square&color=e6a23c&label=Stars" alt="GitHub Stars"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache--2.0-blue?style=flat-square" alt="Apache-2.0 License"></a>
   <img src="https://img.shields.io/badge/Windows-10%2F11%20x64-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows 10/11 x64">
   <img src="https://img.shields.io/badge/UI-English%20%7C%20%E7%AE%80%E4%B8%AD-4b5563?style=flat-square" alt="English and Simplified Chinese UI">
-  <img src="https://img.shields.io/badge/Data-Local--first%20%C2%B7%20No%20account-173d35?style=flat-square" alt="Local-first, no account">
 </p>
 
 <p align="center">
@@ -146,7 +147,7 @@ Download from **[GitHub Releases (latest)](https://github.com/elvinzou/upyougo-r
 <summary><strong>Windows SmartScreen warning? / FAQ</strong></summary>
 
 - **Why does Windows say "Windows protected your PC"?** The standalone GitHub installer is currently unsigned (no commercial Authenticode certificate yet). After confirming you downloaded it from [this repository's Releases page](https://github.com/elvinzou/upyougo-releases/releases/latest), click **More info → Run anyway**. You can verify the ZIP against the matching `.sha256` file.
-- **GitHub's "Source code" archive is documentation only.** Download `UpYouGo-Setup.exe` or `UpYouGo-Windows-x64.zip` from Releases to run the app.
+- **GitHub's "Source code" archive is raw source, not a ready-to-run installer.** Download `UpYouGo-Setup.exe` or `UpYouGo-Windows-x64.zip` from Releases, or build it yourself using the commands below.
 - **Are imported character packs included in backups?** No—`.upyougo` backups include settings, statistics, and behavioral records. Keep your original character pack files separately when switching PCs.
 
 </details>
@@ -167,9 +168,31 @@ Download from **[GitHub Releases (latest)](https://github.com/elvinzou/upyougo-r
 - The app UI supports **English** and **Simplified Chinese**. The installer and maintenance tool remain in Chinese.
 - Specific WeChat capture-overlay versions and physical multi-monitor / mixed-DPI setups still need environment-specific validation.
 - A full uninstaller and automatic cleanup of old version folders are not yet included.
-- This repository distributes installers and documentation. Development history lives separately while preparing a privacy-audited open-source release.
+- Earlier internal development history and unrelated prototypes are kept private; this repository contains the clean, privacy-audited Windows desktop source code starting at v1.4.2.
 
 </details>
+
+---
+
+## Build from source
+
+Requires Windows 10/11 x64 and .NET Framework 4.8 (`csc.exe`). Running the main panel also requires [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
+
+```powershell
+git clone https://github.com/elvinzou/upyougo-releases.git
+cd upyougo-releases/WindowsReminder
+.\Package-UpYouGo.ps1
+```
+
+Outputs are generated under `WindowsReminder/dist/`. See [CONTRIBUTING.md](CONTRIBUTING.md) for running automated checks and submitting PRs.
+
+---
+
+## License & artwork
+
+- **Source code**: licensed under the **[Apache License 2.0](LICENSE)** (see [NOTICE](NOTICE)).
+- **Original character artwork, icons & promotional imagery** (`WindowsReminder/Assets/` and `/assets/`): **All rights reserved** — not covered by Apache-2.0. See [WindowsReminder/Assets/LICENSE](WindowsReminder/Assets/LICENSE) for terms.
+- **Third-party binaries**: Microsoft Edge WebView2 SDK DLLs are documented in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ---
 

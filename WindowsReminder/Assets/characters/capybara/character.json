@@ -1,0 +1,299 @@
+{
+  "version": 1,
+  "id": "capybara",
+  "name": "手绘水豚",
+  "nameEn": "Capybara",
+  "description": "松弛的慢性子，喜欢叶子和安静陪伴。",
+  "descriptionEn": "An easygoing friend who enjoys leaves and quiet company.",
+  "author": "UpYouGo",
+  "license": "Original artwork generated for UpYouGo",
+  "rendering": "smooth",
+  "baseWidth": 400,
+  "baseHeight": 400,
+  "anchorX": 200,
+  "anchorY": 376,
+  "actions": {
+    "idle": [
+      {
+        "image": "atlas.png",
+        "x": 63,
+        "y": 42,
+        "width": 280,
+        "height": 303,
+        "offsetX": 60,
+        "offsetY": 73,
+        "duration": 2500
+      }
+    ],
+    "blink": [
+      {
+        "image": "atlas.png",
+        "x": 412,
+        "y": 49,
+        "width": 277,
+        "height": 297,
+        "offsetX": 61,
+        "offsetY": 79,
+        "duration": 110
+      },
+      {
+        "image": "atlas.png",
+        "x": 63,
+        "y": 42,
+        "width": 280,
+        "height": 303,
+        "offsetX": 60,
+        "offsetY": 73,
+        "duration": 100
+      }
+    ],
+    "look": [
+      {
+        "image": "atlas.png",
+        "x": 768,
+        "y": 50,
+        "width": 260,
+        "height": 297,
+        "offsetX": 70,
+        "offsetY": 79,
+        "duration": 500
+      },
+      {
+        "image": "atlas.png",
+        "x": 63,
+        "y": 42,
+        "width": 280,
+        "height": 303,
+        "offsetX": 60,
+        "offsetY": 73,
+        "duration": 140
+      }
+    ],
+    "pet": [
+      {
+        "image": "atlas.png",
+        "x": 1115,
+        "y": 50,
+        "width": 273,
+        "height": 296,
+        "offsetX": 63,
+        "offsetY": 80,
+        "duration": 900
+      },
+      {
+        "image": "atlas.png",
+        "x": 63,
+        "y": 42,
+        "width": 280,
+        "height": 303,
+        "offsetX": 60,
+        "offsetY": 73,
+        "duration": 140
+      }
+    ],
+    "feed": [
+      {
+        "image": "atlas.png",
+        "x": 56,
+        "y": 393,
+        "width": 271,
+        "height": 300,
+        "offsetX": 64,
+        "offsetY": 76,
+        "duration": 1300
+      },
+      {
+        "image": "atlas.png",
+        "x": 1115,
+        "y": 50,
+        "width": 273,
+        "height": 296,
+        "offsetX": 63,
+        "offsetY": 80,
+        "duration": 300
+      },
+      {
+        "image": "atlas.png",
+        "x": 63,
+        "y": 42,
+        "width": 280,
+        "height": 303,
+        "offsetX": 60,
+        "offsetY": 73,
+        "duration": 140
+      }
+    ],
+    "play": [
+      {
+        "image": "atlas.png",
+        "x": 394,
+        "y": 403,
+        "width": 358,
+        "height": 289,
+        "offsetX": 21,
+        "offsetY": 87,
+        "duration": 1250
+      },
+      {
+        "image": "atlas.png",
+        "x": 767,
+        "y": 733,
+        "width": 292,
+        "height": 303,
+        "offsetX": 54,
+        "offsetY": 73,
+        "duration": 300
+      },
+      {
+        "image": "atlas.png",
+        "x": 63,
+        "y": 42,
+        "width": 280,
+        "height": 303,
+        "offsetX": 60,
+        "offsetY": 73,
+        "duration": 140
+      }
+    ],
+    "drag": [
+      {
+        "image": "atlas.png",
+        "x": 787,
+        "y": 357,
+        "width": 242,
+        "height": 311,
+        "offsetX": 79,
+        "offsetY": 45,
+        "duration": 1000
+      }
+    ],
+    "drop": [
+      {
+        "image": "atlas.png",
+        "x": 1117,
+        "y": 414,
+        "width": 286,
+        "height": 279,
+        "offsetX": 57,
+        "offsetY": 97,
+        "duration": 240
+      },
+      {
+        "image": "atlas.png",
+        "x": 63,
+        "y": 42,
+        "width": 280,
+        "height": 303,
+        "offsetX": 60,
+        "offsetY": 73,
+        "duration": 180
+      }
+    ],
+    "stand": [
+      {
+        "image": "atlas.png",
+        "x": 44,
+        "y": 702,
+        "width": 322,
+        "height": 338,
+        "offsetX": 39,
+        "offsetY": 38,
+        "duration": 1200
+      }
+    ],
+    "sit": [
+      {
+        "image": "atlas.png",
+        "x": 405,
+        "y": 763,
+        "width": 295,
+        "height": 272,
+        "offsetX": 52,
+        "offsetY": 104,
+        "duration": 1200
+      }
+    ],
+    "confirm": [
+      {
+        "image": "atlas.png",
+        "x": 767,
+        "y": 733,
+        "width": 292,
+        "height": 303,
+        "offsetX": 54,
+        "offsetY": 73,
+        "duration": 800
+      },
+      {
+        "image": "atlas.png",
+        "x": 63,
+        "y": 42,
+        "width": 280,
+        "height": 303,
+        "offsetX": 60,
+        "offsetY": 73,
+        "duration": 160
+      }
+    ],
+    "greet": [
+      {
+        "image": "atlas.png",
+        "x": 767,
+        "y": 733,
+        "width": 292,
+        "height": 303,
+        "offsetX": 54,
+        "offsetY": 73,
+        "duration": 650
+      },
+      {
+        "image": "atlas.png",
+        "x": 63,
+        "y": 42,
+        "width": 280,
+        "height": 303,
+        "offsetX": 60,
+        "offsetY": 73,
+        "duration": 140
+      }
+    ],
+    "rest": [
+      {
+        "image": "atlas.png",
+        "x": 1091,
+        "y": 836,
+        "width": 338,
+        "height": 197,
+        "offsetX": 31,
+        "offsetY": 179,
+        "duration": 5000
+      }
+    ]
+  },
+  "lines": {
+    "pet": [
+      "嗯……很舒服。"
+    ],
+    "pet-en": [
+      "Mmm... that feels nice."
+    ],
+    "feed": [
+      "慢慢嚼一片叶子。"
+    ],
+    "feed-en": [
+      "Taking my time with this leaf."
+    ],
+    "play": [
+      "我碰到球啦。"
+    ],
+    "play-en": [
+      "I touched the ball!"
+    ],
+    "confirm": [
+      "慢慢来，换个姿势。"
+    ],
+    "confirm-en": [
+      "Take it easy. Time for a stretch."
+    ]
+  }
+}

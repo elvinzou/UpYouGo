@@ -1,0 +1,25 @@
+# Build outputs
+WindowsReminder/dist/
+WindowsReminder/*.exe
+WindowsReminder/qa/*.exe
+*.zip
+*.sha256
+*.pdb
+*.log
+
+# Runtime / user data
+WebView2Data/
+settings.ini
+session-state.json
+*.upyougo
+*.bak
+
+# Local secrets & OS junk
+.env
+.env.*
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vs/
+.vscode/
+*.user

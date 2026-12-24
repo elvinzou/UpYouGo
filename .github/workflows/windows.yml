@@ -1,0 +1,35 @@
+name: Windows build and updater checks
+on:
+  push:
+    branches: [main]
+    paths: ['WindowsReminder/**', '.github/workflows/windows.yml']
+  pull_request:
+    paths: ['WindowsReminder/**', '.github/workflows/windows.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        shell: powershell
+        working-directory: WindowsReminder
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build complete packages
+        run: .\Package-UpYouGo.ps1
+      - name: Installer and online release tests
+        run: |
+          $package = (Get-ChildItem .\dist\*\UpYouGo-Windows-x64.zip | Sort-Object LastWriteTime -Descending | Select-Object -First 1).FullName
+          .\qa\Test-Installer.ps1 -Package $package
+          .\qa\Test-ReleaseUpdates.ps1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: UpYouGo-Windows
+          path: |
+            WindowsReminder/dist/*/UpYouGo-Setup.exe
+            WindowsReminder/dist/*/UpYouGo-Windows-x64.zip
+            WindowsReminder/dist/*/UpYouGo-Windows-x64.zip.sha256
+          retention-days: 14
