@@ -1,16 +1,16 @@
-name: 功能建议 / Feature request
-description: 描述你希望改善的使用场景
+name: Feature request / 功能建议
+description: Suggest an improvement, companion idea, or workflow enhancement
 title: "[Feature] "
 body:
   - type: textarea
     id: scenario
     attributes:
-      label: 使用场景与当前问题
+      label: Use case & current friction
     validations:
       required: true
   - type: textarea
     id: outcome
     attributes:
-      label: 期望的操作或结果
+      label: Desired behavior or outcome
     validations:
       required: true

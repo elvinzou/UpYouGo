@@ -1,8 +1,8 @@
-> **1.4.0 · 2026-10-21** — この文書には旧バージョンの説明が含まれます。1.4.0 の仲間・パック読み込み・端への収納については、最新の手順をご覧ください： [English](../en/USER_GUIDE.md) / [简体中文](../../USER_GUIDE.md)。
+> **1.4.0 · 2026-10-21** — この文書には旧バージョンの説明が含まれます。1.4.0 の仲間・パック読み込み・端への収納については、最新の手順をご覧ください： [English](../en/USER_GUIDE.md) / [简体中文](../zh-CN/USER_GUIDE.md)。
 
 # 変更履歴
 
-[English](../en/CHANGELOG.md) | **日本語** | [한국어](../ko/CHANGELOG.md) | [简体中文](../../CHANGELOG.md) | [繁體中文](../zh-Hant/CHANGELOG.md)
+[English](../en/CHANGELOG.md) | **日本語** | [한국어](../ko/CHANGELOG.md) | [简体中文](../zh-CN/CHANGELOG.md) | [繁體中文](../zh-Hant/CHANGELOG.md)
 
 ## 1.2.3 — 2026-09-28
 

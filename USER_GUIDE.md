@@ -1,57 +1,61 @@
-# 使用指南 · UpYouGo 1.4.2
+# User Guide · UpYouGo 1.4.2
 
-[返回产品首页](README.md) · [English](i18n/en/USER_GUIDE.md) · [角色包格式](docs/CHARACTER-PACKS.md)
+[Home](README.md) · [简体中文](i18n/zh-CN/USER_GUIDE.md) · [Character Pack Format (ZH)](docs/CHARACTER-PACKS.md)
 
-## 安装、升级与首次运行
+## Installation and upgrades
 
-1. 从 [最新版发布页](https://github.com/elvinzou/upyougo-releases/releases/latest) 下载 `UpYouGo-Setup.exe`。
-2. 选择独立、当前用户可写的文件夹，例如 `D:\Apps\UpYouGo`，完成安装。
-3. 设置坐站时长、工作时间及可选午休，点击开始计时。
+1. Download the latest **`UpYouGo-Setup.exe`** from [GitHub Releases](https://github.com/elvinzou/upyougo-releases/releases/latest).
+2. Choose a dedicated writable folder (for example `D:\Apps\UpYouGo`) and complete setup.
+3. Configure your sitting/standing durations, work schedule, and optional lunch break, then start the timer.
 
-默认安装位置为 `%LOCALAPPDATA%\Programs\UpYouGo`。需要 Windows x64、.NET Framework（建议 4.8）与 Microsoft Edge WebView2 Runtime。便携版需完整解压 ZIP，不能只复制 EXE 或直接在压缩包中运行。
+The default install folder is `%LOCALAPPDATA%\Programs\UpYouGo`. Requires Windows 10/11 x64, .NET Framework (4.8 recommended), and [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). The installer does not bundle the full WebView2 Runtime.
 
-支持更新接口的旧版会保存退出；更早的便携版请先从托盘退出。若旧版“版本与更新”无法打开，直接运行最新版安装器即可。设置和统计保留，当前倒计时不会续接。
+Portable users must extract the **entire** `UpYouGo-Windows-x64.zip` before launching—do not copy only the executable or run inside the archive viewer.
 
-## 坐站提醒
+If an older updater window fails to open, run the latest installer directly. Existing settings and records are preserved.
 
-设置坐姿与站姿时长后开始计时。气泡提醒出现时：
-- 已实际站起：点击“我站起来了”。
-- 已实际坐下：点击“我坐下了”。
-- 暂时不方便：选择延后 2 / 5 / 10 分钟，或开启免打扰。
+## Timers and reminders
 
-确认动作才进入下一阶段。程序不通过摄像头或传感器检测姿势。
+Start the timer after setting your sitting and standing durations. When a reminder bubble arrives:
 
-在日程设置中配置星期、中国调休、当天工作/休息覆盖和可选午休。锁屏与睡眠按离开规则冻结计时，长时间离开后选择继续或重新开始。手动免打扰与全屏自动静默相互独立。
+- **I am standing**: confirms you stood up and switches to the standing phase.
+- **I am sitting**: confirms you sat back down and starts the next sitting phase.
+- **Snooze**: postpones for 2, 5, or 10 minutes; or enable manual Do Not Disturb.
 
-## 选择和调整桌宠
+Only explicit confirmation advances the phase. UpYouGo does not use cameras or sensors to detect posture.
 
-打开主面板底部“桌宠设置”：
-1. 点击像素猫、九千岁、水豚或 Q 版伙伴的角色卡片。
-2. 可试播摸摸、投喂、玩球及起身/坐下动作；试播不写入真实计时或统计。
-3. 修改名字，调整 70%–150% 大小，选择是否启用“拖到边缘时收起”。
-4. 点击“应用到桌面”保存并使用。
+In **Reminder schedule**, configure weekdays, daily hours, optional lunch breaks, Chinese holidays/make-up workdays, and today's override. Lock and sleep events follow away-detection rules. Manual Do Not Disturb and fullscreen auto-quiet operate independently.
 
-| 操作 | 反馈 |
+## Pet settings
+
+Open **Pet settings** at the bottom of the main panel:
+
+1. Pick **Pixel Cat**, **Jiu Qian Sui**, **Capybara**, or **Chibi Companion**.
+2. Preview petting, snack, ball play, and stand/sit animations without affecting your real timer or stats.
+3. Rename your companion, adjust display size (70%–150%), and toggle edge docking.
+4. Click **Apply to desktop**.
+
+| Action | Result |
 | --- | --- |
-| 单击桌宠 | 摸摸与角色回应 |
-| 双击桌宠 | 打开主面板 |
-| 按住拖动 | 调整位置，松开后落稳 |
-| 右键 → 给零食 | 播放一次进食互动 |
-| 右键 → 玩一会儿 | 播放一次玩球互动 |
-| 拖到左/右边缘松手 | 启用贴边时收起，靠近时展开 |
-| 提醒到点 | 先展开桌宠，再显示确认气泡 |
+| Single click | Pet the companion |
+| Double click | Open the main panel |
+| Hold and drag | Reposition the companion |
+| Right-click → Give a snack / Play a bit | Play one short interaction |
+| Drop near the left/right screen edge | Retract when edge docking is enabled |
+| Pointer arrives / reminder is due | Expand automatically |
+| Recover pet | Undo manual hiding or docking and move back into a visible work area |
 
-提醒可以打断普通互动，连续互动不无限排队。减少动态效果时停用自主循环，保留必要的静态回应。
+Reminders take priority over casual interactions, and repeated clicks do not build an unbounded queue. Windows Reduced Motion disables autonomous loops while keeping essential static responses.
 
-## 导入 ZIP / 文件夹
+## Import a ZIP or folder character pack
 
-两种按钮导入的是同一种角色包，任选其一。
+Both buttons import the same format:
 
-- **导入 ZIP**：选择符合本软件格式的 ZIP 文件。
-- **导入文件夹**：选择直接包含 `character.json` 的那层文件夹。
-- 导入成功后选中角色，点击 **“应用到桌面”** 才会切换。
+- **Import ZIP**: pick a compatible `.zip` character pack.
+- **Import folder**: pick the folder directly containing `character.json`.
+- After importing, select the new card and click **Apply to desktop**.
 
-最小结构：
+Minimal layout:
 
 ```text
 my-pet/
@@ -59,41 +63,44 @@ my-pet/
   idle.png
 ```
 
-ZIP 根目录直接放这些文件，或仅含一层外部角色文件夹。需要 JSON + 透明 PNG；普通照片 ZIP、GIF、视频或其他软件的角色包不能直接导入，也不会自动从照片生成动作。
+A ZIP may place `character.json` at the root or inside one enclosing folder. Packs require JSON configuration and transparent PNG artwork. Regular photo archives, GIFs, videos, or packs from other apps cannot be imported directly, and photos are not converted into animations automatically.
 
-角色保存至 `%APPDATA%\LumbarReminder\characters\<id>`，以后不依赖原 ZIP 或文件夹。重复 ID 不覆盖，失败显示原因并保留当前角色。完整配置与限制见 [角色包说明](docs/CHARACTER-PACKS.md)。
+Imported packs are stored at `%APPDATA%\LumbarReminder\characters\<id>`, independent of the app folder, so updates never overwrite them. Duplicate IDs are rejected safely. See [docs/CHARACTER-PACKS.md](docs/CHARACTER-PACKS.md) for the full schema and validation limits.
 
-## 找回桌宠
+## Recover a hidden pet
 
-在桌宠设置或托盘菜单点击“找回桌宠”：
-- 取消手动隐藏与本次贴边，移回可见工作区。
-- 保留当前角色、大小、计时和统计，不会生成第二只。
-- 真正全屏期间延后显示，退出全屏后恢复；提醒仍可保留退出缓冲。
+Use **Recover pet** in Pet settings or the tray menu:
 
-1.4.0 修复了临时全屏窗口结束后桌宠额外隐藏 10 秒的问题。若具体微信版本截图后仍有异常，请记录微信版本、应用版本，以及是完成截图还是按 Esc 取消。
+- Restores visibility and moves the pet inside a visible screen work area.
+- Keeps the current character, size, timer, and statistics without creating a duplicate window.
+- During genuine fullscreen use, display is deferred until fullscreen exits. Version 1.4.0 removed the extra 10-second hide after temporary fullscreen windows close.
 
-## 数据备份与恢复
+If a specific WeChat screenshot overlay version still behaves unexpectedly, please report the WeChat version, UpYouGo version, and whether you completed capture or pressed Esc.
 
-托盘 → “导出个人数据”，保存 `.upyougo` 文件。恢复时选择“从备份恢复”，程序先校验，再于 `%APPDATA%\LumbarReminder\backups` 保存恢复前的数据副本。
+## Backup and restore
 
-备份包含设置、时间统计、行为记录与现有的对应本地备份文件；不包含角色素材、日历缓存、开机启动注册表项或 WebView2 缓存。迁移自定义角色需另外保留角色包。恢复不续接原倒计时。
+Use the tray menu to export settings, time statistics, and behavioral records into a `.upyougo` file. Restoring validates the archive and saves a pre-restore copy under `%APPDATA%\LumbarReminder\backups`.
 
-## 更新与退出
+Backups do **not** include imported character artwork, calendar caches, WebView2 caches, or the Windows startup registry entry. Keep original character packs separately. Restoring a personal backup clears the old temporary session state.
 
-安装版启动后及每 6 小时检查正式 Release，预发布版不会自动提示。托盘 → “版本与更新”，查看说明后选择下载，或选择完整本地 ZIP。程序先校验，再保存退出并验证新版；启动失败可回退，回退不恢复或删除个人数据。
+## Updates, session recovery, and quitting
 
-关闭主面板不会退出。彻底退出请使用托盘菜单。
+Installed builds check stable GitHub Releases at startup and every 6 hours (prereleases are ignored). Open **Version & updates** from the tray menu to review notes and update online, or select a complete local ZIP. Files are verified before exiting the running version; if startup verification fails, the app rolls back automatically without reverting personal data.
 
-## 常见问题
+From **v1.4.2**, short interruptions within the same work period resume your saved phase and progress automatically. At the away threshold (5 minutes by default), across work periods, or after schedule changes, choose **Continue previous** or **Start over**. Manual pauses stay paused; time while closed is not counted. First upgrades from 1.4.0 or earlier have no prior saved session to recover.
 
-| 问题 | 处理方式 |
+Closing the main panel leaves UpYouGo running in the system tray. Use the tray menu to quit.
+
+## Troubleshooting
+
+| Issue | Fix |
 | --- | --- |
-| 主面板初始化失败 | 检查 WebView2 Runtime，确认便携包完整解压 |
-| 找不到新版本 | 确认网络能访问 GitHub，发布源为 `elvinzou/upyougo-releases` |
-| 下载失败 | 当前版本继续运行，稍后重试或使用完整本地 ZIP |
-| 安装目录无权限 | 换成当前用户可写的独立目录，安装器不自动提权 |
-| 动作减少或不播放 | 检查 Windows 减少动态效果、免打扰和当前提醒状态 |
-| 导入失败 | 检查包格式、图片和重复 ID，按提示修正 |
-| 重启后等待选择 | 同一工作时段内短中断自动接续；达到离开阈值或跨时段则选择继续或重新开始。首次从旧版升级没有历史进度可恢复，详见 [计时接续](docs/SESSION-RECOVERY.md) |
+| Main panel fails to initialize | Verify WebView2 Runtime is installed and the portable ZIP is fully extracted |
+| Cannot find updates | Check connectivity to GitHub; the update source is `elvinzou/upyougo-releases` |
+| Download fails | Your current version continues running; retry later or update from a local ZIP |
+| Install folder permission error | Pick a writable directory owned by your user (the installer does not elevate) |
+| Animations reduced or paused | Check Windows Reduced Motion, Do Not Disturb, and active reminder state |
+| Character pack import rejected | Check JSON format, transparent PNG limits, and duplicate IDs |
+| Prompted to continue/restart after relaunch | Expected for long gaps, cross-period restarts, or schedule changes; see [SESSION-RECOVERY.md](docs/SESSION-RECOVERY.md) |
 
-[数据说明](docs/PRIVACY.md) · [更新记录](CHANGELOG.md) · [问题反馈](https://github.com/elvinzou/upyougo-releases/issues)
+[Changelog](CHANGELOG.md) · [Privacy & Network (ZH)](docs/PRIVACY.md) · [Issues](https://github.com/elvinzou/upyougo-releases/issues)

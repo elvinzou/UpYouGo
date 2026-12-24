@@ -1,35 +1,107 @@
-# 起身啦 · UpYouGo
+<p align="center">
+  <img src="../../assets/brand-cover-en.svg" width="100%" alt="UpYouGo: Stay focused. Remember to move.">
+</p>
 
-**集中する時間に、立ち上がるきっかけを。**
+<h1 align="center">UpYouGo · 起身啦</h1>
 
-Windows 向けの座る・立つ切り替えリマインダーとデスクトップの仲間。勤務時間に合わせた通知、気軽なふれあい、ローカルの記録を備えています。アカウント登録は不要です。
+<p align="center">
+  <strong>集中を妨げない Windows 向け座る・立つリマインダーと、反応してくれるデスクトップの仲間。</strong><br>
+  アカウント不要 · 広告なし · ローカル保存 · 4 種類の仲間 · 自分だけのキャラパック対応
+</p>
 
-**[1.4.2 をダウンロード](https://github.com/elvinzou/upyougo-releases/releases/latest)** · [使い方](USER_GUIDE.md) · [English](../en/README.md) · [简体中文](../../README.md)
+<p align="center">
+  <a href="https://github.com/elvinzou/upyougo-releases/releases/latest"><img src="https://img.shields.io/github/v/release/elvinzou/upyougo-releases?style=flat-square&color=1f6f5f&label=Release" alt="Latest Release"></a>
+  <a href="https://github.com/elvinzou/upyougo-releases/releases"><img src="https://img.shields.io/github/downloads/elvinzou/upyougo-releases/total?style=flat-square&color=2d8a76&label=Downloads" alt="Total Downloads"></a>
+  <a href="https://github.com/elvinzou/upyougo-releases/stargazers"><img src="https://img.shields.io/github/stars/elvinzou/upyougo-releases?style=flat-square&color=e6a23c&label=Stars" alt="GitHub Stars"></a>
+  <img src="https://img.shields.io/badge/Windows-10%2F11%20x64-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows 10/11 x64">
+  <img src="https://img.shields.io/badge/UI-English%20%7C%20%E7%AE%80%E4%B8%AD-4b5563?style=flat-square" alt="English and Simplified Chinese UI">
+</p>
+
+<p align="center">
+  <a href="https://github.com/elvinzou/upyougo-releases/releases/latest"><strong>最新版をダウンロード</strong></a>
+  · <a href="USER_GUIDE.md">使い方</a>
+  · <a href="../../docs/CHARACTER-PACKS.md">キャラパック形式</a>
+  · <a href="CHANGELOG.md">変更履歴</a>
+  · <a href="https://github.com/elvinzou/upyougo-releases/issues">Issues</a>
+</p>
+
+<p align="center">
+  <a href="../../README.md">English</a> · <a href="../zh-CN/README.md">简体中文</a> · <a href="../zh-Hant/README.md">繁體中文</a> · <strong>日本語</strong> · <a href="../ko/README.md">한국어</a>
+</p>
+
+---
+
+## なぜ UpYouGo なのか？
+
+| | 一般的な休憩タイマー | 通常のデスクトップペット | **UpYouGo** |
+| --- | :---: | :---: | :---: |
+| 通知方法 | システム通知 / 画面ロック | 座る・立つ管理なし | **入力フォーカスを奪わない吹き出し** |
+| 勤務日程 | 基本的な時間帯のみ | なし | **曜日・昼休み・中国の祝日と振替出勤日・当日上書き** |
+| 全画面 / スリープ | 誤通知しやすい | 非対応 | **全画面自動静音、ロック凍結、再起動後の再開** |
+| ふれあい | ほぼなし | あり | **4 種類の仲間 + なでる/おやつ/ボール + 端収納** |
+| カスタムキャラ | 非対応 | 一部対応 | **フォルダー / ZIP の `JSON + PNG` 読み込み** |
+| アカウント / 広告 | 登録・広告ありが多い | さまざま | **登録不要 · 広告なし · ローカル保存** |
 
 ## 自分に合うデスクトップの仲間を
 
-![Desktop companions](../../assets/desktop-companions.png)
+<p align="center">
+  <img src="../../assets/desktop-companions-en.png" width="100%" alt="Pixel Cat, Jiu Qian Sui, Capybara, and Chibi Companion">
+</p>
 
-ピクセル猫、九千岁、手描きのカピバラ、デフォルメキャラクターの 4 種類。なでる、おやつ、ボール遊び、名前の変更、70%〜150% のサイズ調整、独立した動作プレビューに対応。左右の端にしまい、マウスを近づけたり通知時刻になったりすると展開します。
+> **九千岁（Jiu Qian Sui）** は実際の愛犬の 3 枚の写真をもとに作られたクリーム色のフレンチブルドッグです。[キャラクターパック形式（中国語）](../../docs/CHARACTER-PACKS.md) に沿って `JSON + PNG` を用意すれば、自分のペットやオリジナルキャラもデスクトップに迎えられます。
 
-## 仕事のリズムに合わせた通知
+<p align="center">
+  <img src="../../assets/cat-actions.gif" width="88%" alt="Pixel cat interaction animations">
+</p>
 
-![Companion speech bubbles](../../assets/companion-dialogs.png)
+<details>
+<summary><strong>ペット設定画面を見る</strong></summary>
+<br>
+<p align="center"><img src="../../assets/pet-settings-en.png" width="760" alt="Pet settings window"></p>
+</details>
 
-- 座る時間と立つ時間を設定し、一時停止・再開・姿勢の確認・スヌーズを利用できます。
-- 勤務時間、曜日、任意の昼休み、中国の祝日と振替出勤日、当日の上書きに対応。
-- 入力フォーカスを奪わない吹き出し、手動のおやすみモード、全画面時の静音、動きを減らす設定。
-- JSON + PNG 形式のキャラクターパックをフォルダーまたは ZIP から読み込み。写真から自動でアニメーションを作る機能ではありません。
-- 設定・統計・行動記録はローカル保存。バックアップと復元に対応し、追加した画像素材は別途保管します。
+## 仕事のリズムに寄り添う通知
 
-## インストール
+<p align="center">
+  <img src="../../assets/companion-dialogs-en.png" width="100%" alt="Rounded speech bubbles for interactions and stand/sit reminders">
+</p>
 
-Releases から UpYouGo-Setup.exe をダウンロードし、書き込み可能な専用フォルダーにインストールします。時間と勤務日程を設定し、メイン画面下部のペット設定から仲間を選びます。ポータブル版は ZIP 全体を展開してください。
+- 入力中のキーボードフォーカスを奪わない吹き出し。画面上端では自動的に下側に表示されます。
+- 忙しいときは **2 / 5 / 10 分スヌーズ**、または手動のおやすみモード（30 分）。
+- 全画面時の自動静音、ロック/スリープ凍結、Windows の「動きを減らす」設定に対応。
 
-## 動作環境と提供範囲
+<table>
+  <tr>
+    <th width="50%">座る・立つタイマー</th>
+    <th width="50%">勤務日程と祝日設定</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="../../assets/timer-panel-en.png" width="360" alt="UpYouGo timer panel"></td>
+    <td align="center"><img src="../../assets/schedule-panel-en.png" width="360" alt="UpYouGo schedule panel"></td>
+  </tr>
+</table>
 
-Windows x64、.NET Framework（4.8 推奨）、Microsoft Edge WebView2 Runtime が必要です。Windows 10/11 を推奨します。アプリの表示言語は簡体字中国語と英語、インストーラーとメンテナンスツールは中国語です。日本語の文書は日本語 UI の提供を意味しません。
+<p align="center"><sub>アプリ UI は <strong>English</strong> と <strong>簡体字中国語</strong> の即時切り替えに対応しています（日本語ドキュメントは日本語 UI の提供を意味しません）。</sub></p>
 
-1.4.2 ではペット描画の安定性を改善しました。同じ勤務時間内の短い中断は保存済みの進行状況から再開し、長い中断や勤務時間の変更後は確認を求めます。1.4.0 以前からの初回更新では旧進行状況は復元できません。1.4.0 では 4 種類の仲間、端への収納、パックの読み込み、新しい吹き出しを追加。一時的な全画面ウィンドウを閉じた後もペットが 10 秒間隠れる問題を修正しました。WeChat の各バージョンや実機の複数画面・混在 DPI 環境は個別の確認が必要です。
+## クイックスタート
 
-[1.4.2 · English](../en/CHANGELOG.md) · [角色包格式](../../docs/CHARACTER-PACKS.md) · [Issues](https://github.com/elvinzou/upyougo-releases/issues)
+**[GitHub Releases（最新版）](https://github.com/elvinzou/upyougo-releases/releases/latest)** からダウンロード：
+
+| ファイル | 用途 | 備考 |
+| --- | --- | --- |
+| **`UpYouGo-Setup.exe`** | **推奨 · 新規 / 更新** | 任意の書き込み可能なフォルダーにインストール可能 |
+| `UpYouGo-Windows-x64.zip` | ポータブル / オフライン更新 | 圧縮ファイル全体を展開してから実行 |
+| `UpYouGo-Windows-x64.zip.sha256` | 整合性チェック | 内蔵アップデータが自動使用 |
+
+**動作環境**: Windows 10/11 x64 · .NET Framework 4.8 推奨 · [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。メイン画面を閉じてもシステムトレイで動作し続けます。
+
+## ローカルデータと現在の範囲
+
+- 設定・統計・行動記録は `%APPDATA%\LumbarReminder`、追加キャラは `characters\` に保存され、外部へアップロードされません。
+- v1.4.2 では描画安定性を改善し、再起動・更新後のタイマー再開に対応しました（1.4.0 以前からの初回更新では旧進行状況は復元できません）。
+- バックアップに追加キャラの画像は含まれません。インストーラーとメンテナンスツールは中国語 UI です。
+- 詳細：[使い方](USER_GUIDE.md) · [変更履歴](CHANGELOG.md) · [データ説明（中国語）](../../docs/PRIVACY.md) · [Issues](https://github.com/elvinzou/upyougo-releases/issues)
+
+<p align="center">
+  もし UpYouGo が少し立ち上がるきっかけになったら、右上の ⭐ <strong>Star</strong> で応援していただけると嬉しいです！
+</p>

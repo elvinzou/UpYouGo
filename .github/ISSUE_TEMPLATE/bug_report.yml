@@ -1,36 +1,36 @@
-name: 问题反馈 / Bug report
-description: 报告可以重现的程序问题
+name: Bug report / 问题反馈
+description: Report a reproducible bug in UpYouGo
 title: "[Bug] "
 body:
   - type: input
     id: version
     attributes:
-      label: UpYouGo 版本
-      placeholder: "例如 1.4.0，GitHub 安装版"
+      label: UpYouGo version
+      placeholder: "e.g. 1.4.2 (GitHub installer)"
     validations:
       required: true
   - type: input
     id: windows
     attributes:
-      label: Windows 与显示环境
-      placeholder: "例如 Windows 11 x64，单屏 150% 缩放"
+      label: Windows version & display setup
+      placeholder: "e.g. Windows 11 x64, single monitor 150% DPI"
     validations:
       required: true
   - type: textarea
     id: steps
     attributes:
-      label: 重现步骤
-      description: 按操作顺序描述；截图相关问题请补充截图工具和版本。
+      label: Steps to reproduce
+      description: Describe the steps in order. For screenshot-overlay issues, include the tool name and version.
     validations:
       required: true
   - type: textarea
     id: behavior
     attributes:
-      label: 实际表现与期望表现
+      label: Actual vs. expected behavior
     validations:
       required: true
   - type: textarea
     id: evidence
     attributes:
-      label: 错误提示或截图
-      description: 可选。只需提供与问题有关的界面或文字。
+      label: Error message or screenshot (optional)
+      description: Please share only relevant UI or text. Do not upload personal backups or private data.
