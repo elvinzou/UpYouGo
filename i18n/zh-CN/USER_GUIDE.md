@@ -4,7 +4,7 @@
 
 ## 安装、升级与首次运行
 
-1. 从 [最新版发布页](https://github.com/elvinzou/upyougo-releases/releases/latest) 下载 `UpYouGo-Setup.exe`。
+1. 从 [最新版发布页](https://github.com/elvinzou/UpYouGo/releases/latest) 下载 `UpYouGo-Setup.exe`。
 2. 选择独立、当前用户可写的文件夹，例如 `D:\Apps\UpYouGo`，完成安装。
 3. 设置坐站时长、工作时间及可选午休，点击开始计时。
 
@@ -96,4 +96,4 @@ ZIP 根目录直接放这些文件，或仅含一层外部角色文件夹。需�
 | 导入失败 | 检查包格式、图片和重复 ID，按提示修正 |
 | 重启后等待选择 | 同一工作时段内短中断自动接续；达到离开阈值或跨时段则选择继续或重新开始。首次从旧版升级没有历史进度可恢复，详见 [计时接续](../../docs/SESSION-RECOVERY.md) |
 
-[数据说明](../../docs/PRIVACY.md) · [更新记录](CHANGELOG.md) · [问题反馈](https://github.com/elvinzou/upyougo-releases/issues)
+[数据说明](../../docs/PRIVACY.md) · [更新记录](CHANGELOG.md) · [问题反馈](https://github.com/elvinzou/UpYouGo/issues)

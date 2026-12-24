@@ -10,27 +10,33 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/elvinzou/upyougo-releases/releases/latest"><img src="https://img.shields.io/github/v/release/elvinzou/upyougo-releases?style=flat-square&color=1f6f5f&label=Release" alt="Latest Release"></a>
-  <a href="https://github.com/elvinzou/upyougo-releases/actions/workflows/windows.yml"><img src="https://img.shields.io/github/actions/workflow/status/elvinzou/upyougo-releases/windows.yml?branch=main&style=flat-square&label=Build" alt="Windows Build"></a>
-  <a href="https://github.com/elvinzou/upyougo-releases/releases"><img src="https://img.shields.io/github/downloads/elvinzou/upyougo-releases/total?style=flat-square&color=2d8a76&label=Downloads" alt="Total Downloads"></a>
-  <a href="https://github.com/elvinzou/upyougo-releases/stargazers"><img src="https://img.shields.io/github/stars/elvinzou/upyougo-releases?style=flat-square&color=e6a23c&label=Stars" alt="GitHub Stars"></a>
+  <a href="https://github.com/elvinzou/UpYouGo/releases/latest"><img src="https://img.shields.io/github/v/release/elvinzou/UpYouGo?style=flat-square&color=1f6f5f&label=Release" alt="Latest Release"></a>
+  <a href="https://github.com/elvinzou/UpYouGo/actions/workflows/windows.yml"><img src="https://img.shields.io/github/actions/workflow/status/elvinzou/UpYouGo/windows.yml?branch=main&style=flat-square&label=Build" alt="Windows Build"></a>
+  <a href="https://github.com/elvinzou/UpYouGo/releases"><img src="https://img.shields.io/github/downloads/elvinzou/UpYouGo/total?style=flat-square&color=2d8a76&label=Downloads" alt="Total Downloads"></a>
+  <a href="https://github.com/elvinzou/UpYouGo/stargazers"><img src="https://img.shields.io/github/stars/elvinzou/UpYouGo?style=flat-square&color=e6a23c&label=Stars" alt="GitHub Stars"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache--2.0-blue?style=flat-square" alt="Apache-2.0 License"></a>
   <img src="https://img.shields.io/badge/Windows-10%2F11%20x64-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows 10/11 x64">
   <img src="https://img.shields.io/badge/UI-English%20%7C%20%E7%AE%80%E4%B8%AD-4b5563?style=flat-square" alt="English and Simplified Chinese UI">
 </p>
 
 <p align="center">
-  <a href="https://github.com/elvinzou/upyougo-releases/releases/latest"><strong>Download Latest</strong></a>
+  <a href="https://github.com/elvinzou/UpYouGo/releases/latest"><strong>Download Latest</strong></a>
   · <a href="#meet-your-desktop-companions">Companions</a>
   · <a href="USER_GUIDE.md">User Guide</a>
   · <a href="docs/CHARACTER-PACKS.md">Character Packs</a>
   · <a href="CHANGELOG.md">Changelog</a>
-  · <a href="https://github.com/elvinzou/upyougo-releases/issues">Issues</a>
+  · <a href="https://github.com/elvinzou/UpYouGo/discussions">Discussions</a>
+  · <a href="https://github.com/elvinzou/UpYouGo/issues">Issues</a>
 </p>
 
 <p align="center">
   <strong>English</strong> · <a href="i18n/zh-CN/README.md">简体中文</a> · <a href="i18n/zh-Hant/README.md">繁體中文</a> · <a href="i18n/ja/README.md">日本語</a> · <a href="i18n/ko/README.md">한국어</a>
 </p>
+
+<p align="center">
+  <img src="assets/hero-demo.gif" width="96%" alt="UpYouGo live desktop demo: Jiu Qian Sui resting beside a code editor, reacting to petting, showing a non-focus-stealing stand-up reminder bubble, confirming posture, and docking to the screen edge">
+</p>
+<p align="center"><sub>Rendered with the actual UpYouGo WinForms bubble controls and companion renderer over a simulated dark editor desktop.</sub></p>
 
 ---
 
@@ -129,7 +135,7 @@ UpYouGo combines both: **quiet when you need focus, warm when it is time to move
 
 ## Quick Start
 
-Download from **[GitHub Releases (latest)](https://github.com/elvinzou/upyougo-releases/releases/latest)**:
+Download from **[GitHub Releases (latest)](https://github.com/elvinzou/UpYouGo/releases/latest)**:
 
 | File | Recommended for | Notes |
 | --- | --- | --- |
@@ -146,7 +152,7 @@ Download from **[GitHub Releases (latest)](https://github.com/elvinzou/upyougo-r
 <details>
 <summary><strong>Windows SmartScreen warning? / FAQ</strong></summary>
 
-- **Why does Windows say "Windows protected your PC"?** The standalone GitHub installer is currently unsigned (no commercial Authenticode certificate yet). After confirming you downloaded it from [this repository's Releases page](https://github.com/elvinzou/upyougo-releases/releases/latest), click **More info → Run anyway**. You can verify the ZIP against the matching `.sha256` file.
+- **Why does Windows say "Windows protected your PC"?** The standalone GitHub installer is currently unsigned (no commercial Authenticode certificate yet). After confirming you downloaded it from [this repository's Releases page](https://github.com/elvinzou/UpYouGo/releases/latest), click **More info → Run anyway**. You can verify the ZIP against the matching `.sha256` file.
 - **GitHub's "Source code" archive is raw source, not a ready-to-run installer.** Download `UpYouGo-Setup.exe` or `UpYouGo-Windows-x64.zip` from Releases, or build it yourself using the commands below.
 - **Are imported character packs included in backups?** No—`.upyougo` backups include settings, statistics, and behavioral records. Keep your original character pack files separately when switching PCs.
 
@@ -179,8 +185,8 @@ Download from **[GitHub Releases (latest)](https://github.com/elvinzou/upyougo-r
 Requires Windows 10/11 x64 and .NET Framework 4.8 (`csc.exe`). Running the main panel also requires [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
 
 ```powershell
-git clone https://github.com/elvinzou/upyougo-releases.git
-cd upyougo-releases/WindowsReminder
+git clone https://github.com/elvinzou/UpYouGo.git
+cd UpYouGo/WindowsReminder
 .\Package-UpYouGo.ps1
 ```
 
@@ -219,7 +225,7 @@ Outputs are generated under `WindowsReminder/dist/`. See [CONTRIBUTING.md](CONTR
 
 ## Feedback & support
 
-Found a bug or have a companion idea? Open an [Issue](https://github.com/elvinzou/upyougo-releases/issues) with your UpYouGo version, Windows version, display scaling, and reproduction steps.
+Found a bug or have a companion idea? Open an [Issue](https://github.com/elvinzou/UpYouGo/issues) with your UpYouGo version, Windows version, display scaling, and reproduction steps.
 
 <p align="center">
   If UpYouGo helped you stand up a little more often today, consider giving it a ⭐ <strong>Star</strong>.<br>

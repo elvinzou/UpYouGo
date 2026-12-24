@@ -4,7 +4,7 @@
 
 ## Installation and upgrades
 
-1. Download the latest **`UpYouGo-Setup.exe`** from [GitHub Releases](https://github.com/elvinzou/upyougo-releases/releases/latest).
+1. Download the latest **`UpYouGo-Setup.exe`** from [GitHub Releases](https://github.com/elvinzou/UpYouGo/releases/latest).
 2. Choose a dedicated writable folder (for example `D:\Apps\UpYouGo`) and complete setup.
 3. Configure your sitting/standing durations, work schedule, and optional lunch break, then start the timer.
 
@@ -103,4 +103,4 @@ Closing the main panel leaves UpYouGo running in the system tray. Use the tray m
 | Character pack import rejected | Check JSON format, transparent PNG limits, and duplicate IDs |
 | Prompted to continue/restart after relaunch | Expected for long gaps, cross-period restarts, or schedule changes; see [SESSION-RECOVERY.md](docs/SESSION-RECOVERY.md) |
 
-[Changelog](CHANGELOG.md) · [Privacy & Network (ZH)](docs/PRIVACY.md) · [Issues](https://github.com/elvinzou/upyougo-releases/issues)
+[Changelog](CHANGELOG.md) · [Privacy & Network (ZH)](docs/PRIVACY.md) · [Issues](https://github.com/elvinzou/UpYouGo/issues)

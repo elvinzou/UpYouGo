@@ -1,8 +1,8 @@
 blank_issues_enabled: true
 contact_links:
   - name: User guide / 使用指南
-    url: https://github.com/elvinzou/upyougo-releases/blob/main/USER_GUIDE.md
+    url: https://github.com/elvinzou/UpYouGo/blob/main/USER_GUIDE.md
     about: Setup, companions, character pack imports, backups, and updates
   - name: Character pack format / 角色包格式
-    url: https://github.com/elvinzou/upyougo-releases/blob/main/docs/CHARACTER-PACKS.md
+    url: https://github.com/elvinzou/UpYouGo/blob/main/docs/CHARACTER-PACKS.md
     about: Create and import custom JSON + PNG desktop companions

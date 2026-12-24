@@ -10,27 +10,33 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/elvinzou/upyougo-releases/releases/latest"><img src="https://img.shields.io/github/v/release/elvinzou/upyougo-releases?style=flat-square&color=1f6f5f&label=Release" alt="Latest Release"></a>
-  <a href="https://github.com/elvinzou/upyougo-releases/actions/workflows/windows.yml"><img src="https://img.shields.io/github/actions/workflow/status/elvinzou/upyougo-releases/windows.yml?branch=main&style=flat-square&label=Build" alt="Windows Build"></a>
-  <a href="https://github.com/elvinzou/upyougo-releases/releases"><img src="https://img.shields.io/github/downloads/elvinzou/upyougo-releases/total?style=flat-square&color=2d8a76&label=Downloads" alt="Total Downloads"></a>
-  <a href="https://github.com/elvinzou/upyougo-releases/stargazers"><img src="https://img.shields.io/github/stars/elvinzou/upyougo-releases?style=flat-square&color=e6a23c&label=Stars" alt="GitHub Stars"></a>
+  <a href="https://github.com/elvinzou/UpYouGo/releases/latest"><img src="https://img.shields.io/github/v/release/elvinzou/UpYouGo?style=flat-square&color=1f6f5f&label=Release" alt="Latest Release"></a>
+  <a href="https://github.com/elvinzou/UpYouGo/actions/workflows/windows.yml"><img src="https://img.shields.io/github/actions/workflow/status/elvinzou/UpYouGo/windows.yml?branch=main&style=flat-square&label=Build" alt="Windows Build"></a>
+  <a href="https://github.com/elvinzou/UpYouGo/releases"><img src="https://img.shields.io/github/downloads/elvinzou/UpYouGo/total?style=flat-square&color=2d8a76&label=Downloads" alt="Total Downloads"></a>
+  <a href="https://github.com/elvinzou/UpYouGo/stargazers"><img src="https://img.shields.io/github/stars/elvinzou/UpYouGo?style=flat-square&color=e6a23c&label=Stars" alt="GitHub Stars"></a>
   <a href="../../LICENSE"><img src="https://img.shields.io/badge/License-Apache--2.0-blue?style=flat-square" alt="Apache-2.0 License"></a>
   <img src="https://img.shields.io/badge/Windows-10%2F11%20x64-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows 10/11 x64">
   <img src="https://img.shields.io/badge/%E7%95%8C%E9%9D%A2-English%20%7C%20%E7%AE%80%E4%B8%AD-4b5563?style=flat-square" alt="English and Simplified Chinese UI">
 </p>
 
 <p align="center">
-  <a href="https://github.com/elvinzou/upyougo-releases/releases/latest"><strong>立即下载最新版</strong></a>
+  <a href="https://github.com/elvinzou/UpYouGo/releases/latest"><strong>立即下载最新版</strong></a>
   · <a href="#选一位桌面伙伴">桌宠预览</a>
   · <a href="USER_GUIDE.md">使用指南</a>
   · <a href="../../docs/CHARACTER-PACKS.md">自制角色包</a>
   · <a href="CHANGELOG.md">更新日志</a>
-  · <a href="https://github.com/elvinzou/upyougo-releases/issues">问题反馈</a>
+  · <a href="https://github.com/elvinzou/UpYouGo/discussions">讨论区</a>
+  · <a href="https://github.com/elvinzou/UpYouGo/issues">问题反馈</a>
 </p>
 
 <p align="center">
   <a href="../../README.md">English</a> · <strong>简体中文</strong> · <a href="../zh-Hant/README.md">繁體中文</a> · <a href="../ja/README.md">日本語</a> · <a href="../ko/README.md">한국어</a>
 </p>
+
+<p align="center">
+  <img src="../../assets/hero-demo-zh.gif" width="96%" alt="UpYouGo 桌面演示：九千岁安静陪伴、摸摸互动、弹出不抢焦点的起身气泡、确认站起与贴边收起探头">
+</p>
+<p align="center"><sub>使用 UpYouGo 实际 WinForms 气泡控件与角色渲染器合成于模拟深色编辑器桌面之上。</sub></p>
 
 ---
 
@@ -127,7 +133,7 @@ UpYouGo 把两者合在了一起：**该安静的时候绝不打扰，该起身�
 
 ## 快速开始
 
-从 **[Releases 最新版](https://github.com/elvinzou/upyougo-releases/releases/latest)** 下载：
+从 **[Releases 最新版](https://github.com/elvinzou/UpYouGo/releases/latest)** 下载：
 
 | 文件 | 适用场景 | 说明 |
 | --- | --- | --- |
@@ -144,7 +150,7 @@ UpYouGo 把两者合在了一起：**该安静的时候绝不打扰，该起身�
 <details>
 <summary><strong>Windows 弹出“已保护你的电脑”？ / 常见问题</strong></summary>
 
-- **未签名提示**：当前独立安装版尚未购买商业代码签名证书。确认文件来自本仓库 [Releases](https://github.com/elvinzou/upyougo-releases/releases/latest) 后，点击「更多信息 → 仍要运行」；也可核对随包发布的 `.sha256` 校验值。
+- **未签名提示**：当前独立安装版尚未购买商业代码签名证书。确认文件来自本仓库 [Releases](https://github.com/elvinzou/UpYouGo/releases/latest) 后，点击「更多信息 → 仍要运行」；也可核对随包发布的 `.sha256` 校验值。
 - **GitHub 自动生成的 Source code ZIP 是源码，不是直接运行的安装包**：普通用户请从 Releases 下载 `UpYouGo-Setup.exe` 或 `UpYouGo-Windows-x64.zip`；开发者可按下方命令自行构建。
 - **个人备份包含哪些内容？**：包含设置、统计和行为记录，**不包含自定义角色素材**；迁移电脑时请另行保留原角色包。
 
@@ -177,8 +183,8 @@ UpYouGo 把两者合在了一起：**该安静的时候绝不打扰，该起身�
 需要 Windows 10/11 x64 与 .NET Framework 4.8（使用系统自带 `csc.exe`）；运行主面板还需 [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
 
 ```powershell
-git clone https://github.com/elvinzou/upyougo-releases.git
-cd upyougo-releases/WindowsReminder
+git clone https://github.com/elvinzou/UpYouGo.git
+cd UpYouGo/WindowsReminder
 .\Package-UpYouGo.ps1
 ```
 
@@ -209,7 +215,7 @@ cd upyougo-releases/WindowsReminder
 
 ## 反馈与支持
 
-遇到问题或有喜欢的桌宠想法，欢迎提交 [Issue](https://github.com/elvinzou/upyougo-releases/issues)（附上应用版本、Windows 版本、缩放比例与复现步骤）。
+遇到问题或有喜欢的桌宠想法，欢迎提交 [Issue](https://github.com/elvinzou/UpYouGo/issues)（附上应用版本、Windows 版本、缩放比例与复现步骤）。
 
 <p align="center">
   如果这只小家伙帮你少坐了一会儿，欢迎点亮右上角的 ⭐ <strong>Star</strong> 支持一下。<br>

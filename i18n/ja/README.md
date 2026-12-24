@@ -10,24 +10,28 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/elvinzou/upyougo-releases/releases/latest"><img src="https://img.shields.io/github/v/release/elvinzou/upyougo-releases?style=flat-square&color=1f6f5f&label=Release" alt="Latest Release"></a>
-  <a href="https://github.com/elvinzou/upyougo-releases/actions/workflows/windows.yml"><img src="https://img.shields.io/github/actions/workflow/status/elvinzou/upyougo-releases/windows.yml?branch=main&style=flat-square&label=Build" alt="Windows Build"></a>
-  <a href="https://github.com/elvinzou/upyougo-releases/releases"><img src="https://img.shields.io/github/downloads/elvinzou/upyougo-releases/total?style=flat-square&color=2d8a76&label=Downloads" alt="Total Downloads"></a>
-  <a href="https://github.com/elvinzou/upyougo-releases/stargazers"><img src="https://img.shields.io/github/stars/elvinzou/upyougo-releases?style=flat-square&color=e6a23c&label=Stars" alt="GitHub Stars"></a>
+  <a href="https://github.com/elvinzou/UpYouGo/releases/latest"><img src="https://img.shields.io/github/v/release/elvinzou/UpYouGo?style=flat-square&color=1f6f5f&label=Release" alt="Latest Release"></a>
+  <a href="https://github.com/elvinzou/UpYouGo/actions/workflows/windows.yml"><img src="https://img.shields.io/github/actions/workflow/status/elvinzou/UpYouGo/windows.yml?branch=main&style=flat-square&label=Build" alt="Windows Build"></a>
+  <a href="https://github.com/elvinzou/UpYouGo/releases"><img src="https://img.shields.io/github/downloads/elvinzou/UpYouGo/total?style=flat-square&color=2d8a76&label=Downloads" alt="Total Downloads"></a>
+  <a href="https://github.com/elvinzou/UpYouGo/stargazers"><img src="https://img.shields.io/github/stars/elvinzou/UpYouGo?style=flat-square&color=e6a23c&label=Stars" alt="GitHub Stars"></a>
   <a href="../../LICENSE"><img src="https://img.shields.io/badge/License-Apache--2.0-blue?style=flat-square" alt="Apache-2.0 License"></a>
   <img src="https://img.shields.io/badge/Windows-10%2F11%20x64-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows 10/11 x64">
 </p>
 
 <p align="center">
-  <a href="https://github.com/elvinzou/upyougo-releases/releases/latest"><strong>最新版をダウンロード</strong></a>
+  <a href="https://github.com/elvinzou/UpYouGo/releases/latest"><strong>最新版をダウンロード</strong></a>
   · <a href="USER_GUIDE.md">使い方</a>
   · <a href="../../docs/CHARACTER-PACKS.md">キャラパック形式</a>
   · <a href="CHANGELOG.md">変更履歴</a>
-  · <a href="https://github.com/elvinzou/upyougo-releases/issues">Issues</a>
+  · <a href="https://github.com/elvinzou/UpYouGo/issues">Issues</a>
 </p>
 
 <p align="center">
   <a href="../../README.md">English</a> · <a href="../zh-CN/README.md">简体中文</a> · <a href="../zh-Hant/README.md">繁體中文</a> · <strong>日本語</strong> · <a href="../ko/README.md">한국어</a>
+</p>
+
+<p align="center">
+  <img src="../../assets/hero-demo.gif" width="96%" alt="UpYouGo desktop demo">
 </p>
 
 ---
@@ -86,7 +90,7 @@
 
 ## クイックスタート
 
-**[GitHub Releases（最新版）](https://github.com/elvinzou/upyougo-releases/releases/latest)** からダウンロード：
+**[GitHub Releases（最新版）](https://github.com/elvinzou/UpYouGo/releases/latest)** からダウンロード：
 
 | ファイル | 用途 | 備考 |
 | --- | --- | --- |
@@ -101,7 +105,7 @@
 - 設定・統計・行動記録は `%APPDATA%\LumbarReminder`、追加キャラは `characters\` に保存され、外部へアップロードされません。
 - v1.4.2 では描画安定性を改善し、再起動・更新後のタイマー再開に対応しました（1.4.0 以前からの初回更新では旧進行状況は復元できません）。
 - バックアップに追加キャラの画像は含まれません。インストーラーとメンテナンスツールは中国語 UI です。
-- 詳細：[使い方](USER_GUIDE.md) · [変更履歴](CHANGELOG.md) · [データ説明（中国語）](../../docs/PRIVACY.md) · [Issues](https://github.com/elvinzou/upyougo-releases/issues)
+- 詳細：[使い方](USER_GUIDE.md) · [変更履歴](CHANGELOG.md) · [データ説明（中国語）](../../docs/PRIVACY.md) · [Issues](https://github.com/elvinzou/UpYouGo/issues)
 
 <p align="center">
   もし UpYouGo が少し立ち上がるきっかけになったら、右上の ⭐ <strong>Star</strong> で応援していただけると嬉しいです！

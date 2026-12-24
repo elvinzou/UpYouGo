@@ -26,7 +26,7 @@ Release의 UpYouGo-Setup.exe를 다운로드하고 쓰기 가능한 전용 폴�
 
 트레이 메뉴에서 개인 데이터를 `.upyougo` 파일로 내보낼 수 있습니다. 복원할 때 파일을 검증하고 현재 데이터를 `%APPDATA%\LumbarReminder\backups`에 보관한 뒤 설정과 기록을 다시 불러옵니다. 이전 카운트다운, 근무일 달력 캐시, Windows 자동 시작 레지스트리 항목은 복원 대상이 아닙니다.
 
-1.2.2에서 업데이트 창이 열리지 않으면 [1.2.3 릴리스](https://github.com/elvinzou/upyougo-releases/releases/tag/v1.2.3)의 `UpYouGo-Setup.exe`를 다운로드해 한 번 실행하세요. 설정과 통계는 유지됩니다.
+1.2.2에서 업데이트 창이 열리지 않으면 [1.2.3 릴리스](https://github.com/elvinzou/UpYouGo/releases/tag/v1.2.3)의 `UpYouGo-Setup.exe`를 다운로드해 한 번 실행하세요. 설정과 통계는 유지됩니다.
 
 ## 자주 발생하는 문제
 

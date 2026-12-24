@@ -4,7 +4,7 @@ Thank you for helping make **UpYouGo (起身啦)** better!
 
 ## Ways to contribute
 
-- **Report bugs or suggest features**: Open an [Issue](https://github.com/elvinzou/upyougo-releases/issues) with your UpYouGo version, Windows version, display scaling, and steps to reproduce.
+- **Report bugs or suggest features**: Open an [Issue](https://github.com/elvinzou/UpYouGo/issues) with your UpYouGo version, Windows version, display scaling, and steps to reproduce.
 - **Improve code & fixes**: Fork this repository, create a feature branch from `main`, and open a Pull Request.
 - **Translations**: Documentation lives in `i18n/`, and app UI strings live in `WindowsReminder/Localization.cs`.
 - **Character packs**: Share ideas or format improvements for `JSON + PNG` companions (see [docs/CHARACTER-PACKS.md](docs/CHARACTER-PACKS.md)).

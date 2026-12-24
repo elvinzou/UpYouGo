@@ -26,7 +26,7 @@ Release の UpYouGo-Setup.exe をダウンロードし、書き込み可能な�
 
 トレイメニューから個人データを `.upyougo` ファイルに書き出せます。復元時はファイルを検証し、現在のデータを `%APPDATA%\LumbarReminder\backups` に保存してから設定と履歴を再読み込みします。以前のカウントダウン、勤務日カレンダーのキャッシュ、Windows の自動起動設定は復元対象外です。
 
-1.2.2 で更新画面が開かない場合は、[1.2.3 のリリース](https://github.com/elvinzou/upyougo-releases/releases/tag/v1.2.3)から `UpYouGo-Setup.exe` をダウンロードして一度実行してください。設定と統計は保持されます。
+1.2.2 で更新画面が開かない場合は、[1.2.3 のリリース](https://github.com/elvinzou/UpYouGo/releases/tag/v1.2.3)から `UpYouGo-Setup.exe` をダウンロードして一度実行してください。設定と統計は保持されます。
 
 ## よくある問題
 
